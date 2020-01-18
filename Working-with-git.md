@@ -18,7 +18,7 @@
 ## Creating pull requests (PRs)
 1. Go to the [Branches page](https://github.com/mnth-titan-robotics/titan-2020/branches) for this repository
 1. Find your branch - e.g. `foo` - and click "New pull request"
-1. Click "Reviewers" and add everyone on this project as a reviewer. You can find the full list below.
+1. Click "Reviewers" and add everyone on this project as a reviewer. You can find the full list [below](#reviewers).
 1. Click "Create pull request"
 
 ## Merging pull requests
